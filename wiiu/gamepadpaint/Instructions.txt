@@ -1,0 +1,73 @@
+GAMEPAD PAINT v0.8 - IMPORTANT INSTRUCTIONS
+==========================================
+Use the Wii U GamePad stylus to draw and tap menu buttons.
+Your artwork is mirrored on the TV.
+
+CONTROLS
+--------
++ (Plus)       Open/close drawing tools
+- (Minus)      Open/close Gallery, Music and Backgrounds
+Y              Toggle eraser
+X              Unused
+L / R          Undo / redo
+D-pad Up       Save artwork
+D-pad Down     Clear active layer (undoable)
+Right stick    Up to zoom in, down to zoom out
+Left stick     Pan around the canvas when zoomed in
+L3             Eyedropper: click stick, then tap a colour
+R3             Open/close layers (click right stick)
+HOME           Exit to Wii U Menu (save first!)
+
+DRAWING TOOLS (+)
+-----------------
+Brushes/Color: choose Pen, Pencil, Marker or Square. Tap the
+colour wheel and adjust the brightness and thickness sliders.
+Advanced: choose Fill Bucket, Line, Rectangle, Ellipse,
+Triangle, Text or Select. Press + again to begin drawing.
+- Bucket: tap an enclosed area on the active layer to fill it.
+- Shapes: drag from the starting point to the desired size.
+- Text: tap the canvas, type using the keyboard, then tap Place text.
+
+SELECT TOOL (Advanced)
+----------------------
+Tap text once to select it; tap again to edit it. Drag to move,
+use the round handle to rotate or the corner handle to resize.
+To select drawn pixels, trace around them and lift the stylus.
+Drag inside the selected area to move it. Only the active layer
+is affected. Pixel selections cannot be rotated or resized.
+While selected: Up duplicates, Down deletes, A/B deselects.
+Deselect before exporting or clearing the canvas.
+
+LAYERS (R3)
+-----------
+Tap a layer to select it. Upper layers appear in front of lower
+ones. Use the menu to add, duplicate, delete, hide or move layers
+up/down. Up to eight layers are supported. Switching layers
+resets undo history, so save before major layer changes.
+
+GALLERY (- > Gallery)
+---------------------
+Tap a picture once to select it, twice to open it. Left/Right
+changes pages. Up copies the selected picture; Down requests
+deletion (press Down again to confirm, B to cancel).
+Gallery copy/delete does not affect the current canvas.
+Save your current artwork before opening another picture.
+
+MUSIC AND BACKGROUNDS (-)
+-----------------------
+Music: tap a track to play it on loop. Adjust the volume slider
+(default 50%) or pause/resume playback.
+Backgrounds: tap a PNG to import it as a new bottom layer named
+Background. Draw on the ordinary layer above it.
+Add your own files to these SD card folders:
+  wiiu/GamePadPaint/music/   (MP3 files)
+  wiiu/GamePadPaint/custom/  (PNG files, not renamed JPEGs)
+
+SAVING
+------
+D-pad Up on the canvas saves a numbered PNG in export/ and a
+matching editable GPP project in projects/. PNGs are flattened,
+but the GPP keeps layers and text editable. Opening a picture
+from the gallery restores its matching project when available.
+Keep both files and save before exiting. There is no guaranteed
+autosave or recovery of unsaved work.
